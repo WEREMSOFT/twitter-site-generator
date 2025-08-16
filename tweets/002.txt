@@ -1,0 +1,2 @@
+2025-08-16
+Hola mundo desde un sitio estático hecho con el preprocesador de C 😎
